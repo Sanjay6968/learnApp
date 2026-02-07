@@ -197,9 +197,9 @@ After running `npm run seed`:
 
 | Name          | Email               | Password    |
 |---------------|---------------------|-------------|
-| Alice Johnson | alice@example.com   | password123 |
-| Bob Smith     | bob@example.com     | password123 |
-| Charlie Brown | charlie@example.com | password123 |
+| monu          | monu@gmail.com      | pass@4647   |
+| sanjay        | sanjay@gmail.com     | pass@777    |
+| manij         | manij@gmail.com     | pass@7878   |
 
 These are also shown directly in the login page UI.
 
@@ -217,13 +217,13 @@ Enter the code on any paid course's detail page → click **Apply** → then **S
 
 ## ☁️ Deployment
 
-### Backend – Render / Railway / Vercel (serverless)
+### Backend – Render 
 1. Push `backend/` to GitHub.
 2. Set environment variables (`MONGO_URI`, `JWT_SECRET`, `PORT`).
 3. Build command: `npm install`
 4. Start command: `node src/app.js`
 
-### Frontend – Vercel / Netlify
+### Frontend – cloudflare
 1. Push `frontend/` to GitHub.
 2. Set `REACT_APP_API_URL` to your deployed backend URL.
 3. Build command: `npm run build`
